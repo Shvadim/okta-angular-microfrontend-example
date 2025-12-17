@@ -1,42 +1,55 @@
-# See http://help.github.com/ignore-files/ for more about ignoring files.
+```
+# Test files
+*.spec.ts
 
-# Compiled output
-/dist
-/tmp
-/out-tsc
-/bazel-out
+# Dependencies
+node_modules/
 
-# Node
-/node_modules
-npm-debug.log
-yarn-error.log
+# Build outputs
+dist/
+build/
+target/
 
-# IDEs and editors
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
 .idea/
-.project
-.classpath
-.c9/
-*.launch
-.settings/
-*.sublime-workspace
 
-# Visual Studio Code
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-.history/*
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Miscellaneous
-/.angular/cache
-.sass-cache/
-/connect.lock
-/coverage
-/libpeerconnection.log
-testem.log
-/typings
+# Temporary files
+*.tmp
+*.swp
+*.swo
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# TypeScript/JavaScript
+*.tsbuildinfo
+.nyc_output/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+```
